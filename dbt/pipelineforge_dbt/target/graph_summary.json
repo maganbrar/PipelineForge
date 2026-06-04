@@ -1,0 +1,1 @@
+{"_invocation_id": "6bfba673-8263-4760-b77d-7b60b922559d", "linked": {"0": {"name": "model.pipelineforge_dbt.revenue_summary", "type": "model"}, "1": {"name": "model.pipelineforge_dbt.active_users", "type": "model"}, "2": {"name": "model.pipelineforge_dbt.category_performance", "type": "model"}}}

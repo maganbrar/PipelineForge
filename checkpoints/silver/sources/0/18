@@ -1,0 +1,4 @@
+v1
+{"path":"file:///mnt/wsl/docker-desktop-bind-mounts/Ubuntu/301f715707d2ffd17d518866219de0d8ce6cad8867810d5e14b6362f03434cf7/delta/bronze/part-00000-6d6b46c6-d5e0-4fb7-bc98-c0eb2b90cd99-c000.snappy.parquet","timestamp":1780079121558,"batchId":18}
+{"path":"file:///mnt/wsl/docker-desktop-bind-mounts/Ubuntu/301f715707d2ffd17d518866219de0d8ce6cad8867810d5e14b6362f03434cf7/delta/bronze/part-00000-a894e4be-43df-4ca5-827b-ea1adebd5ad2-c000.snappy.parquet","timestamp":1780079124600,"batchId":18}
+{"path":"file:///mnt/wsl/docker-desktop-bind-mounts/Ubuntu/301f715707d2ffd17d518866219de0d8ce6cad8867810d5e14b6362f03434cf7/delta/bronze/part-00000-99a0f161-dfce-4563-a4b8-af9eb057edab-c000.snappy.parquet","timestamp":1780079130722,"batchId":18}

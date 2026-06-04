@@ -1,0 +1,40 @@
+[2026-05-29T19:15:44.409+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-05-29T19:15:44.447+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pipelineforge_gold_snowflake.gold_layer manual__2026-05-29T19:15:43.327595+00:00 [queued]>
+[2026-05-29T19:15:44.456+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pipelineforge_gold_snowflake.gold_layer manual__2026-05-29T19:15:43.327595+00:00 [queued]>
+[2026-05-29T19:15:44.456+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-05-29T19:15:44.471+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): gold_layer> on 2026-05-29 19:15:43.327595+00:00
+[2026-05-29T19:15:44.480+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'pipelineforge_gold_snowflake', 'gold_layer', 'manual__2026-05-29T19:15:43.327595+00:00', '--job-id', '59', '--raw', '--subdir', 'DAGS_FOLDER/pipelineforge_dag.py', '--cfg-path', '/tmp/tmp7g69kcxh']
+[2026-05-29T19:15:44.487+0000] {standard_task_runner.py:91} INFO - Job 59: Subtask gold_layer
+[2026-05-29T19:15:44.489+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=464) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-05-29T19:15:44.489+0000] {standard_task_runner.py:63} INFO - Started process 465 to run task
+[2026-05-29T19:15:44.575+0000] {task_command.py:426} INFO - Running <TaskInstance: pipelineforge_gold_snowflake.gold_layer manual__2026-05-29T19:15:43.327595+00:00 [running]> on host 9d9f325b8f05
+[2026-05-29T19:15:44.860+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pipelineforge_gold_snowflake' AIRFLOW_CTX_TASK_ID='gold_layer' AIRFLOW_CTX_EXECUTION_DATE='2026-05-29T19:15:43.327595+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-29T19:15:43.327595+00:00'
+[2026-05-29T19:15:44.863+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-05-29T19:15:44.924+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-05-29T19:15:44.927+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', '\n        cd /opt/pipelineforge &&\n        source venv/bin/activate &&\n        python spark/gold_batch.py\n        ']
+[2026-05-29T19:15:44.944+0000] {subprocess.py:86} INFO - Output:
+[2026-05-29T19:15:45.076+0000] {subprocess.py:93} INFO - Traceback (most recent call last):
+[2026-05-29T19:15:45.077+0000] {subprocess.py:93} INFO -   File "/opt/pipelineforge/spark/gold_batch.py", line 6, in <module>
+[2026-05-29T19:15:45.081+0000] {subprocess.py:93} INFO -     from pyspark.sql import SparkSession
+[2026-05-29T19:15:45.081+0000] {subprocess.py:93} INFO - ModuleNotFoundError: No module named 'pyspark'
+[2026-05-29T19:15:45.085+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2026-05-29T19:15:45.087+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-05-29T19:15:45.100+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-05-29T19:15:45.104+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=pipelineforge_gold_snowflake, task_id=gold_layer, run_id=manual__2026-05-29T19:15:43.327595+00:00, execution_date=20260529T191543, start_date=20260529T191544, end_date=20260529T191545
+[2026-05-29T19:15:45.119+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 59 for task gold_layer (Bash command failed. The command returned a non-zero exit code 1.; 465)
+[2026-05-29T19:15:45.147+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-05-29T19:15:45.173+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-05-29T19:15:45.180+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,11 @@
+name: 'pipelineforge_dbt'
+version: '1.0'
+config-version: 2
+
+profile: 'pipelineforge_dbt'
+
+model-paths: ["models"]
+
+models:
+  pipelineforge_dbt:
+    +materialized: view

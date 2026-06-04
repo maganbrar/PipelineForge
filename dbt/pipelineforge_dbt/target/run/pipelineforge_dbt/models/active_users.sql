@@ -1,0 +1,14 @@
+
+  create or replace   view PIPELINEFORGE.ANALYTICS.active_users
+  
+  
+  
+  
+  as (
+    SELECT
+    CATEGORY,
+    SUM(UNIQUE_USERS) AS ACTIVE_USERS
+FROM PIPELINEFORGE.ANALYTICS.AGG_HOURLY_REVENUE
+GROUP BY CATEGORY
+  );
+

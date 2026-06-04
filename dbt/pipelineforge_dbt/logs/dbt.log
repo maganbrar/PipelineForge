@@ -1,0 +1,298 @@
+[0m20:18:49.703632 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73aae6d13fb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73aae764efc0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73aae8fe7530>]}
+
+
+============================== 20:18:49.722921 | ad7cad35-ee82-4c8c-89e4-d3ca4033871f ==============================
+[0m20:18:49.722921 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:18:49.724248 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'debug': 'False', 'invocation_command': 'dbt debug --profiles-dir /app', 'partial_parse': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'log_format': 'default', 'use_experimental_parser': 'False', 'introspect': 'True', 'fail_fast': 'False', 'empty': 'None', 'profiles_dir': '/app', 'log_path': '/app/logs', 'no_print': 'None', 'target_path': 'None', 'write_json': 'True'}
+[0m20:18:49.751227 [info ] [MainThread]: dbt version: 1.11.11
+[0m20:18:49.751858 [info ] [MainThread]: python version: 3.12.13
+[0m20:18:49.752482 [info ] [MainThread]: python path: /usr/local/bin/python3.12
+[0m20:18:49.752942 [info ] [MainThread]: os info: Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.41
+[0m20:18:50.103056 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:18:50.103749 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:18:50.104229 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:18:50.200467 [info ] [MainThread]: Using profiles dir at /app
+[0m20:18:50.201279 [info ] [MainThread]: Using profiles.yml file at /app/profiles.yml
+[0m20:18:50.201934 [info ] [MainThread]: Using dbt_project.yml file at /app/dbt_project.yml
+[0m20:18:50.203332 [info ] [MainThread]: adapter type: snowflake
+[0m20:18:50.204222 [info ] [MainThread]: adapter version: 1.11.5
+[0m20:18:50.412364 [info ] [MainThread]: Configuration:
+[0m20:18:50.413016 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:18:50.413498 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:18:50.414019 [info ] [MainThread]: Required dependencies:
+[0m20:18:50.414568 [debug] [MainThread]: Executing "git --help"
+[0m20:18:50.418122 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m20:18:50.418664 [info ] [MainThread]: Connection:
+[0m20:18:50.419146 [info ] [MainThread]:   account: GCJRLDU-BX78737
+[0m20:18:50.419696 [info ] [MainThread]:   user: BRARMAGAN
+[0m20:18:50.420154 [info ] [MainThread]:   database: PIPELINEFORGE
+[0m20:18:50.420610 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m20:18:50.421073 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m20:18:50.421532 [info ] [MainThread]:   schema: ANALYTICS
+[0m20:18:50.422026 [info ] [MainThread]:   authenticator: None
+[0m20:18:50.422567 [info ] [MainThread]:   oauth_client_id: None
+[0m20:18:50.423044 [info ] [MainThread]:   query_tag: None
+[0m20:18:50.423548 [info ] [MainThread]:   client_session_keep_alive: False
+[0m20:18:50.424280 [info ] [MainThread]:   host: None
+[0m20:18:50.425002 [info ] [MainThread]:   port: None
+[0m20:18:50.425582 [info ] [MainThread]:   proxy_host: None
+[0m20:18:50.426307 [info ] [MainThread]:   proxy_port: None
+[0m20:18:50.426781 [info ] [MainThread]:   protocol: None
+[0m20:18:50.427222 [info ] [MainThread]:   connect_retries: 1
+[0m20:18:50.427635 [info ] [MainThread]:   connect_timeout: None
+[0m20:18:50.428049 [info ] [MainThread]:   retry_on_database_errors: False
+[0m20:18:50.428484 [info ] [MainThread]:   retry_all: False
+[0m20:18:50.428908 [info ] [MainThread]:   insecure_mode: False
+[0m20:18:50.429465 [info ] [MainThread]:   reuse_connections: True
+[0m20:18:50.429961 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m20:18:50.430373 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m20:18:50.431001 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m20:18:50.536336 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m20:18:50.698118 [debug] [MainThread]: Using snowflake connection "debug"
+[0m20:18:50.698716 [debug] [MainThread]: On debug: select 1 as id
+[0m20:18:50.699255 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:18:52.784872 [debug] [MainThread]: SQL status: SUCCESS 1 in 2.085 seconds
+[0m20:18:52.786624 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:18:52.787651 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:18:52.788551 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m20:18:52.790817 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 3.2594035, "process_in_blocks": "8584", "process_kernel_time": 0.964219, "process_mem_max_rss": "148256", "process_out_blocks": "7056", "process_user_time": 2.611428}
+[0m20:18:52.791421 [debug] [MainThread]: Command `dbt debug` failed at 20:18:52.791314 after 3.26 seconds
+[0m20:18:52.791929 [debug] [MainThread]: Connection 'debug' was left open.
+[0m20:18:52.792348 [debug] [MainThread]: On debug: Close
+[0m20:18:52.942691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73aae66924b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73aae3660230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73aae3660050>]}
+[0m20:18:52.943389 [debug] [MainThread]: Flushing usage events
+[0m20:18:54.332151 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:21:14.129694 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b7006db0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b7b17020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b68a21e0>]}
+
+
+============================== 20:21:14.136756 | ffa767fb-1d08-48c5-b892-9fade018176f ==============================
+[0m20:21:14.136756 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:21:14.137569 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'version_check': 'True', 'static_parser': 'True', 'cache_selected_only': 'False', 'log_path': '/app/logs', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'log_format': 'default', 'empty': 'False', 'profiles_dir': '/app', 'use_experimental_parser': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'warn_error': 'None', 'write_json': 'True', 'printer_width': '80', 'target_path': 'None', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'invocation_command': 'dbt run --profiles-dir /app', 'log_cache_events': 'False'}
+[0m20:21:14.427667 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:21:14.428321 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:21:14.428816 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:21:14.680217 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b65539e0>]}
+[0m20:21:14.746894 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b4522660>]}
+[0m20:21:14.747939 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m20:21:14.844343 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m20:21:14.846957 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m20:21:14.847437 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b4397500>]}
+[0m20:21:16.277096 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b1b596d0>]}
+[0m20:21:16.352503 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m20:21:16.358409 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m20:21:16.372576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b1b9c410>]}
+[0m20:21:16.373275 [info ] [MainThread]: Found 3 models, 536 macros
+[0m20:21:16.373784 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b1bb6930>]}
+[0m20:21:16.375884 [info ] [MainThread]: 
+[0m20:21:16.376567 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:21:16.377123 [info ] [MainThread]: 
+[0m20:21:16.378034 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:21:16.379366 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_PIPELINEFORGE'
+[0m20:21:16.435290 [debug] [ThreadPool]: Using snowflake connection "list_PIPELINEFORGE"
+[0m20:21:16.435874 [debug] [ThreadPool]: On list_PIPELINEFORGE: show terse schemas in database PIPELINEFORGE
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "connection_name": "list_PIPELINEFORGE"} */
+[0m20:21:16.436338 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:21:18.558952 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 2.123 seconds
+[0m20:21:18.564890 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_PIPELINEFORGE, now list_PIPELINEFORGE_ANALYTICS)
+[0m20:21:18.576767 [debug] [ThreadPool]: Using snowflake connection "list_PIPELINEFORGE_ANALYTICS"
+[0m20:21:18.577299 [debug] [ThreadPool]: On list_PIPELINEFORGE_ANALYTICS: show objects in PIPELINEFORGE.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "connection_name": "list_PIPELINEFORGE_ANALYTICS"} */;
+[0m20:21:18.719327 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.142 seconds
+[0m20:21:18.722067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b436a6c0>]}
+[0m20:21:18.732673 [debug] [Thread-2 (]: Began running node model.pipelineforge_dbt.revenue_summary
+[0m20:21:18.733590 [info ] [Thread-2 (]: 1 of 1 START sql view model ANALYTICS.revenue_summary .......................... [RUN]
+[0m20:21:18.734385 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_PIPELINEFORGE_ANALYTICS, now model.pipelineforge_dbt.revenue_summary)
+[0m20:21:18.734920 [debug] [Thread-2 (]: Began compiling node model.pipelineforge_dbt.revenue_summary
+[0m20:21:18.868681 [debug] [Thread-2 (]: Writing injected SQL for node "model.pipelineforge_dbt.revenue_summary"
+[0m20:21:18.904946 [debug] [Thread-2 (]: Began executing node model.pipelineforge_dbt.revenue_summary
+[0m20:21:18.938094 [debug] [Thread-2 (]: Writing runtime sql for node "model.pipelineforge_dbt.revenue_summary"
+[0m20:21:18.949823 [debug] [Thread-2 (]: Using snowflake connection "model.pipelineforge_dbt.revenue_summary"
+[0m20:21:18.950367 [debug] [Thread-2 (]: On model.pipelineforge_dbt.revenue_summary: create or replace   view PIPELINEFORGE.ANALYTICS.revenue_summary
+  
+  
+  
+  
+  as (
+    SELECT
+    CATEGORY,
+    SUM(TOTAL_REVENUE) AS TOTAL_REVENUE,
+    SUM(TOTAL_EVENTS) AS TOTAL_EVENTS,
+    SUM(UNIQUE_USERS) AS TOTAL_USERS
+FROM PIPELINEFORGE.ANALYTICS.AGG_HOURLY_REVENUE
+GROUP BY CATEGORY
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "node_id": "model.pipelineforge_dbt.revenue_summary"} */;
+[0m20:21:19.360399 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.410 seconds
+[0m20:21:19.384558 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ffa767fb-1d08-48c5-b892-9fade018176f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b5e34320>]}
+[0m20:21:19.385384 [info ] [Thread-2 (]: 1 of 1 OK created sql view model ANALYTICS.revenue_summary ..................... [[32mSUCCESS 1[0m in 0.65s]
+[0m20:21:19.386178 [debug] [Thread-2 (]: Finished running node model.pipelineforge_dbt.revenue_summary
+[0m20:21:19.388731 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:21:19.389194 [debug] [MainThread]: Connection 'model.pipelineforge_dbt.revenue_summary' was left open.
+[0m20:21:19.389688 [debug] [MainThread]: On model.pipelineforge_dbt.revenue_summary: Close
+[0m20:21:19.537809 [info ] [MainThread]: 
+[0m20:21:19.538512 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 3.16 seconds (3.16s).
+[0m20:21:19.539576 [debug] [MainThread]: Command end result
+[0m20:21:19.580673 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m20:21:19.585099 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m20:21:19.594270 [debug] [MainThread]: Wrote artifact RunExecutionResult to /app/target/run_results.json
+[0m20:21:19.594845 [info ] [MainThread]: 
+[0m20:21:19.595454 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:21:19.595996 [info ] [MainThread]: 
+[0m20:21:19.596701 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=1
+[0m20:21:19.598118 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 5.559798, "process_in_blocks": "11808", "process_kernel_time": 0.800328, "process_mem_max_rss": "159668", "process_out_blocks": "7080", "process_user_time": 4.217729}
+[0m20:21:19.598763 [debug] [MainThread]: Command `dbt run` succeeded at 20:21:19.598649 after 5.56 seconds
+[0m20:21:19.599287 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b638af00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b78ecb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b99b37898e0>]}
+[0m20:21:19.599797 [debug] [MainThread]: Flushing usage events
+[0m20:21:21.126443 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:25:36.864674 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f523516e10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f5229f0440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f522dc4b60>]}
+
+
+============================== 20:25:36.871613 | 6bfba673-8263-4760-b77d-7b60b922559d ==============================
+[0m20:25:36.871613 [info ] [MainThread]: Running with dbt=1.11.11
+[0m20:25:36.872340 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'debug': 'False', 'use_experimental_parser': 'False', 'log_path': '/app/logs', 'profiles_dir': '/app', 'introspect': 'True', 'use_colors': 'True', 'quiet': 'False', 'fail_fast': 'False', 'static_parser': 'True', 'invocation_command': 'dbt run --profiles-dir /app', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'log_format': 'default', 'log_cache_events': 'False', 'empty': 'False', 'write_json': 'True', 'cache_selected_only': 'False', 'no_print': 'None', 'warn_error': 'None'}
+[0m20:25:37.221937 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m20:25:37.222587 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m20:25:37.223078 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m20:25:37.458332 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f521122f00>]}
+[0m20:25:37.538021 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f520c87830>]}
+[0m20:25:37.539681 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m20:25:37.658810 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m20:25:37.807673 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 2 files changed.
+[0m20:25:37.808375 [debug] [MainThread]: Partial parsing: updated file: pipelineforge_dbt://models/active_users.sql
+[0m20:25:37.808923 [debug] [MainThread]: Partial parsing: updated file: pipelineforge_dbt://models/category_performance.sql
+[0m20:25:38.103157 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f51df08b30>]}
+[0m20:25:38.190458 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m20:25:38.195904 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m20:25:38.211108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f51dfa6210>]}
+[0m20:25:38.211842 [info ] [MainThread]: Found 3 models, 536 macros
+[0m20:25:38.212545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f51df92ed0>]}
+[0m20:25:38.214931 [info ] [MainThread]: 
+[0m20:25:38.215634 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m20:25:38.216321 [info ] [MainThread]: 
+[0m20:25:38.217234 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m20:25:38.223700 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_PIPELINEFORGE'
+[0m20:25:38.293216 [debug] [ThreadPool]: Using snowflake connection "list_PIPELINEFORGE"
+[0m20:25:38.293953 [debug] [ThreadPool]: On list_PIPELINEFORGE: show terse schemas in database PIPELINEFORGE
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "connection_name": "list_PIPELINEFORGE"} */
+[0m20:25:38.294545 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m20:25:40.272269 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 1.978 seconds
+[0m20:25:40.276077 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_PIPELINEFORGE, now list_PIPELINEFORGE_ANALYTICS)
+[0m20:25:40.289482 [debug] [ThreadPool]: Using snowflake connection "list_PIPELINEFORGE_ANALYTICS"
+[0m20:25:40.290140 [debug] [ThreadPool]: On list_PIPELINEFORGE_ANALYTICS: show objects in PIPELINEFORGE.ANALYTICS
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "connection_name": "list_PIPELINEFORGE_ANALYTICS"} */;
+[0m20:25:40.416027 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.125 seconds
+[0m20:25:40.418922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f524ff9a90>]}
+[0m20:25:40.427036 [debug] [Thread-2 (]: Began running node model.pipelineforge_dbt.active_users
+[0m20:25:40.427647 [debug] [Thread-3 (]: Began running node model.pipelineforge_dbt.category_performance
+[0m20:25:40.428225 [debug] [Thread-4 (]: Began running node model.pipelineforge_dbt.revenue_summary
+[0m20:25:40.428729 [info ] [Thread-2 (]: 1 of 3 START sql view model ANALYTICS.active_users ............................. [RUN]
+[0m20:25:40.429494 [info ] [Thread-3 (]: 2 of 3 START sql view model ANALYTICS.category_performance ..................... [RUN]
+[0m20:25:40.430186 [info ] [Thread-4 (]: 3 of 3 START sql view model ANALYTICS.revenue_summary .......................... [RUN]
+[0m20:25:40.430804 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_PIPELINEFORGE_ANALYTICS, now model.pipelineforge_dbt.active_users)
+[0m20:25:40.431600 [debug] [Thread-3 (]: Acquiring new snowflake connection 'model.pipelineforge_dbt.category_performance'
+[0m20:25:40.432205 [debug] [Thread-4 (]: Acquiring new snowflake connection 'model.pipelineforge_dbt.revenue_summary'
+[0m20:25:40.432681 [debug] [Thread-2 (]: Began compiling node model.pipelineforge_dbt.active_users
+[0m20:25:40.433158 [debug] [Thread-3 (]: Began compiling node model.pipelineforge_dbt.category_performance
+[0m20:25:40.433631 [debug] [Thread-4 (]: Began compiling node model.pipelineforge_dbt.revenue_summary
+[0m20:25:40.440464 [debug] [Thread-2 (]: Writing injected SQL for node "model.pipelineforge_dbt.active_users"
+[0m20:25:40.442921 [debug] [Thread-3 (]: Writing injected SQL for node "model.pipelineforge_dbt.category_performance"
+[0m20:25:40.445162 [debug] [Thread-4 (]: Writing injected SQL for node "model.pipelineforge_dbt.revenue_summary"
+[0m20:25:40.471573 [debug] [Thread-2 (]: Began executing node model.pipelineforge_dbt.active_users
+[0m20:25:40.495860 [debug] [Thread-4 (]: Began executing node model.pipelineforge_dbt.revenue_summary
+[0m20:25:40.507178 [debug] [Thread-3 (]: Began executing node model.pipelineforge_dbt.category_performance
+[0m20:25:40.536883 [debug] [Thread-3 (]: Writing runtime sql for node "model.pipelineforge_dbt.category_performance"
+[0m20:25:40.537323 [debug] [Thread-2 (]: Writing runtime sql for node "model.pipelineforge_dbt.active_users"
+[0m20:25:40.541758 [debug] [Thread-4 (]: Writing runtime sql for node "model.pipelineforge_dbt.revenue_summary"
+[0m20:25:40.548457 [debug] [Thread-2 (]: Using snowflake connection "model.pipelineforge_dbt.active_users"
+[0m20:25:40.549372 [debug] [Thread-4 (]: Using snowflake connection "model.pipelineforge_dbt.revenue_summary"
+[0m20:25:40.549791 [debug] [Thread-2 (]: On model.pipelineforge_dbt.active_users: create or replace   view PIPELINEFORGE.ANALYTICS.active_users
+  
+  
+  
+  
+  as (
+    SELECT
+    CATEGORY,
+    SUM(UNIQUE_USERS) AS ACTIVE_USERS
+FROM PIPELINEFORGE.ANALYTICS.AGG_HOURLY_REVENUE
+GROUP BY CATEGORY
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "node_id": "model.pipelineforge_dbt.active_users"} */;
+[0m20:25:40.550490 [debug] [Thread-4 (]: On model.pipelineforge_dbt.revenue_summary: create or replace   view PIPELINEFORGE.ANALYTICS.revenue_summary
+  
+  
+  
+  
+  as (
+    SELECT
+    CATEGORY,
+    SUM(TOTAL_REVENUE) AS TOTAL_REVENUE,
+    SUM(TOTAL_EVENTS) AS TOTAL_EVENTS,
+    SUM(UNIQUE_USERS) AS TOTAL_USERS
+FROM PIPELINEFORGE.ANALYTICS.AGG_HOURLY_REVENUE
+GROUP BY CATEGORY
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "node_id": "model.pipelineforge_dbt.revenue_summary"} */;
+[0m20:25:40.551965 [debug] [Thread-3 (]: Using snowflake connection "model.pipelineforge_dbt.category_performance"
+[0m20:25:40.552419 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m20:25:40.553590 [debug] [Thread-3 (]: On model.pipelineforge_dbt.category_performance: create or replace   view PIPELINEFORGE.ANALYTICS.category_performance
+  
+  
+  
+  
+  as (
+    SELECT
+    CATEGORY,
+    SUM(TOTAL_EVENTS) AS EVENTS,
+    SUM(TOTAL_REVENUE) AS REVENUE,
+    AVG(AVG_PRICE) AS AVG_PRICE
+FROM PIPELINEFORGE.ANALYTICS.AGG_HOURLY_REVENUE
+GROUP BY CATEGORY
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "pipelineforge_dbt", "target_name": "dev", "node_id": "model.pipelineforge_dbt.category_performance"} */;
+[0m20:25:40.559943 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m20:25:40.755601 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.204 seconds
+[0m20:25:40.782151 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f5231cc8f0>]}
+[0m20:25:40.783487 [info ] [Thread-2 (]: 1 of 3 OK created sql view model ANALYTICS.active_users ........................ [[32mSUCCESS 1[0m in 0.35s]
+[0m20:25:40.785575 [debug] [Thread-2 (]: Finished running node model.pipelineforge_dbt.active_users
+[0m20:25:41.827099 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.267 seconds
+[0m20:25:41.829526 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f51d10e5d0>]}
+[0m20:25:41.830294 [info ] [Thread-3 (]: 2 of 3 OK created sql view model ANALYTICS.category_performance ................ [[32mSUCCESS 1[0m in 1.40s]
+[0m20:25:41.831384 [debug] [Thread-3 (]: Finished running node model.pipelineforge_dbt.category_performance
+[0m20:25:41.832804 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.280 seconds
+[0m20:25:41.837550 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6bfba673-8263-4760-b77d-7b60b922559d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f51d10e8a0>]}
+[0m20:25:41.838360 [info ] [Thread-4 (]: 3 of 3 OK created sql view model ANALYTICS.revenue_summary ..................... [[32mSUCCESS 1[0m in 1.41s]
+[0m20:25:41.839254 [debug] [Thread-4 (]: Finished running node model.pipelineforge_dbt.revenue_summary
+[0m20:25:41.842157 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m20:25:41.842783 [debug] [MainThread]: Connection 'model.pipelineforge_dbt.active_users' was left open.
+[0m20:25:41.843489 [debug] [MainThread]: On model.pipelineforge_dbt.active_users: Close
+[0m20:25:41.984640 [debug] [MainThread]: Connection 'model.pipelineforge_dbt.category_performance' was left open.
+[0m20:25:41.985272 [debug] [MainThread]: On model.pipelineforge_dbt.category_performance: Close
+[0m20:25:42.198449 [debug] [MainThread]: Connection 'model.pipelineforge_dbt.revenue_summary' was left open.
+[0m20:25:42.199869 [debug] [MainThread]: On model.pipelineforge_dbt.revenue_summary: Close
+[0m20:25:42.342349 [info ] [MainThread]: 
+[0m20:25:42.343073 [info ] [MainThread]: Finished running 3 view models in 0 hours 0 minutes and 4.13 seconds (4.13s).
+[0m20:25:42.344485 [debug] [MainThread]: Command end result
+[0m20:25:42.413584 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m20:25:42.421389 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m20:25:42.433561 [debug] [MainThread]: Wrote artifact RunExecutionResult to /app/target/run_results.json
+[0m20:25:42.434383 [info ] [MainThread]: 
+[0m20:25:42.435190 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m20:25:42.435938 [info ] [MainThread]: 
+[0m20:25:42.436608 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=3
+[0m20:25:42.437965 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 5.6466627, "process_in_blocks": "5536", "process_kernel_time": 0.930074, "process_mem_max_rss": "166668", "process_out_blocks": "7048", "process_user_time": 3.680033}
+[0m20:25:42.438713 [debug] [MainThread]: Command `dbt run` succeeded at 20:25:42.438560 after 5.65 seconds
+[0m20:25:42.439629 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f52293d640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f522c84ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75f5231cc8f0>]}
+[0m20:25:42.440312 [debug] [MainThread]: Flushing usage events
+[0m20:25:43.841704 [debug] [MainThread]: An error was encountered while trying to flush usage events

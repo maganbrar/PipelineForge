@@ -1,0 +1,22 @@
+pipelineforge_dbt:
+  target: dev
+
+  outputs:
+    dev:
+      type: snowflake
+
+      account: GCJRLDU-BX78737
+
+      user: BRARMAGAN
+
+      password: Avni7017754963
+
+      role: ACCOUNTADMIN
+
+      database: PIPELINEFORGE
+
+      warehouse: COMPUTE_WH
+
+      schema: ANALYTICS
+
+      threads: 4

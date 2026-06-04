@@ -1,0 +1,21 @@
+[2026-05-29T05:28:08.154+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-05-29T05:28:08.251+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: pipelineforge_dag.gold_layer manual__2026-05-29T05:28:02.067722+00:00 [queued]>
+[2026-05-29T05:28:08.272+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: pipelineforge_dag.gold_layer manual__2026-05-29T05:28:02.067722+00:00 [queued]>
+[2026-05-29T05:28:08.273+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-05-29T05:28:08.303+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): gold_layer> on 2026-05-29 05:28:02.067722+00:00
+[2026-05-29T05:28:08.332+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=198) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-05-29T05:28:08.325+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'pipelineforge_dag', 'gold_layer', 'manual__2026-05-29T05:28:02.067722+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/pipelineforge_dag.py', '--cfg-path', '/tmp/tmp8901xmgu']
+[2026-05-29T05:28:08.336+0000] {standard_task_runner.py:63} INFO - Started process 199 to run task
+[2026-05-29T05:28:08.337+0000] {standard_task_runner.py:91} INFO - Job 7: Subtask gold_layer
+[2026-05-29T05:28:08.644+0000] {task_command.py:426} INFO - Running <TaskInstance: pipelineforge_dag.gold_layer manual__2026-05-29T05:28:02.067722+00:00 [running]> on host 9d9f325b8f05
+[2026-05-29T05:28:09.226+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='pipelineforge_dag' AIRFLOW_CTX_TASK_ID='gold_layer' AIRFLOW_CTX_EXECUTION_DATE='2026-05-29T05:28:02.067722+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-05-29T05:28:02.067722+00:00'
+[2026-05-29T05:28:09.233+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-05-29T05:28:09.336+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2026-05-29T05:28:09.346+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'echo Running Gold Layer']
+[2026-05-29T05:28:09.403+0000] {subprocess.py:86} INFO - Output:
+[2026-05-29T05:28:09.413+0000] {subprocess.py:93} INFO - Running Gold Layer
+[2026-05-29T05:28:09.416+0000] {subprocess.py:97} INFO - Command exited with return code 0
+[2026-05-29T05:28:09.421+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-05-29T05:28:09.494+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=pipelineforge_dag, task_id=gold_layer, run_id=manual__2026-05-29T05:28:02.067722+00:00, execution_date=20260529T052802, start_date=20260529T052808, end_date=20260529T052809
+[2026-05-29T05:28:09.567+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-05-29T05:28:09.642+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
